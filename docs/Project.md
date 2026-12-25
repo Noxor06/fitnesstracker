@@ -57,7 +57,7 @@ A self-hostable, multi-user web app for tracking **calorie intake** (food, macro
 - GitHub Issues, Projects (board view), Milestones.
 
 ### Basic Requirements
-- [ ] `git init` in `~/git/github/fitness-tracker`, with a public GitHub repo created
+- [x] `git init` in `~/git/github/fitness-tracker`, with a public GitHub repo created
 - [ ] `project.md` (this file), `LEARNING_LOG.md` and `docs/adr/` committed
 - [ ] ADR template chosen (e.g. [Michael Nygard's format](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)) and **ADR-0001: "Record architecture decisions"** written
 - [ ] GitHub Project board with columns *Backlog / Next / In progress / Done*, and milestones M1–M4 created
